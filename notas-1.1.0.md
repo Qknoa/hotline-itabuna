@@ -1,0 +1,5 @@
+- After Flappy: a queda de moto e quatro missões no hospital, três delas com o Breno
+- As Ruas, na neblina, com receitas novas (depois de um dos finais)
+- Placar entre amigos e botão de atualizar no menu
+- Golpes acertam quem está na frente e quem está no dash
+- Missões extras só abrem depois de um dos finais
